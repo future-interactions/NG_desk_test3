@@ -1,0 +1,457 @@
+[
+  {
+    "id": "b84b41d5-1681-4b4b-962c-3a1533f3e0e3",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info content",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 0,
+    "sortOrder": 0,
+    "sectionTitle": "Paintings",
+    "title": "Admission",
+    "cost": "Free",
+    "position": "left"
+  },
+  {
+    "id": "24a9e497-df79-48ad-9889-2f9cf083eb6c",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info content",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 0,
+    "sortOrder": 1,
+    "sectionTitle": "Paintings",
+    "title": "Audio tour",
+    "cost": "£7",
+    "languages": [
+      "English",
+      "Italian",
+      "French",
+      "Spanish",
+      "Bosnian"
+    ],
+    "position": "left"
+  },
+  {
+    "id": "28b0f471-c901-48a2-8977-cda269532758",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info content",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 0,
+    "sortOrder": 2,
+    "sectionTitle": "Paintings",
+    "title": "BSL and Audio Description Guide",
+    "cost": "Free",
+    "languages": [
+      "BSL",
+      "AD"
+    ],
+    "position": "left"
+  },
+  {
+    "id": "bc8fd18d-47f6-4f24-8509-a09aa40e37af",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info content",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 0,
+    "sortOrder": 3,
+    "sectionTitle": "Paintings",
+    "title": "Art Guide",
+    "cost": "£2",
+    "position": "left"
+  },
+  {
+    "id": "f2ecdbde-91c1-428f-b95d-b785c8ff9306",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "membership",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 1,
+    "sortOrder": 0,
+    "sectionTitle": "Membership",
+    "sectionSubtitle": "<p>Join today</p>",
+    "title": "House Membership",
+    "description": "<p>Exclusive access to Supporters' House<br/>Unlimited free access to all exhibitions</p>",
+    "cost": "From £130",
+    "position": "left"
+  },
+  {
+    "id": "971b0ed2-41eb-4366-870f-90d03fc57c8d",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "membership",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 1,
+    "sortOrder": 1,
+    "sectionTitle": "Membership",
+    "sectionSubtitle": "<p>Join today</p>",
+    "title": "Exhibition Membership",
+    "description": "<p>Unlimited free access to all exhibitions<br/>Preview days and such</p>",
+    "cost": "From £68",
+    "position": "left"
+  },
+  {
+    "id": "a2456b4b-6422-4c59-9e19-deef97305770",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "membership",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 1,
+    "sortOrder": 2,
+    "sectionTitle": "Membership",
+    "sectionSubtitle": "<p>Join today</p>",
+    "title": "Friend Membership",
+    "description": "<p>Booking priority and one free exhibition ticket<br/>Online exclusives</p>",
+    "cost": "£45",
+    "position": "left"
+  },
+  {
+    "id": "845e5d74-2f44-49ed-ad98-8fa3b35ec045",
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info content",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 0,
+    "sectionOrder": 2,
+    "sortOrder": 0,
+    "sectionTitle": "Events",
+    "sectionSubtitle": "<p>Ask a host about free and ticketed events</p>",
+    "position": "left"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "ddf2e648-da26-4e20-a889-16cdf1db9386",
+    "sortOrder": 0,
+    "subheadings": [
+      "Zurbarán"
+    ],
+    "title": "Adults",
+    "cost": "From £20"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "f31c70b4-8d4e-475f-b490-5160aea2d455",
+    "sortOrder": 1,
+    "subheadings": [
+      "Zurbarán"
+    ],
+    "title": "Under 18s",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "0630bb8b-d446-4be0-9d69-2fba3df351ed",
+    "sortOrder": 2,
+    "subheadings": [
+      "Zurbarán"
+    ],
+    "title": "Members",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "5488b3dc-ec4b-4be2-bee5-138873d3c94a",
+    "sortOrder": 3,
+    "subheadings": [
+      "Zurbarán"
+    ],
+    "title": "Audio guides",
+    "cost": "£5",
+    "languages": [
+      "English",
+      "German",
+      "French",
+      "某些东"
+    ]
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "6fd91998-075d-475c-a1ee-5476e1274749",
+    "sortOrder": 4,
+    "subheadings": [
+      "Zurbarán"
+    ],
+    "title": "All day Fridays",
+    "cost": "Pay what you wish"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "0c29507e-c90b-4646-9058-7a3f039c4800",
+    "sortOrder": 5,
+    "subheadings": [
+      "Stubbs: Portrait of a Horse"
+    ],
+    "title": "Admission",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "207c4bf6-1c67-4c0d-b9c2-00bd5f57bf3d",
+    "sortOrder": 6,
+    "subheadings": [
+      "The Carracci Cartoons:\nMyths in the Making"
+    ],
+    "title": "Adults",
+    "cost": "£18"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "e9a9d32a-7619-45c5-8367-0aa73f4700de",
+    "sortOrder": 7,
+    "subheadings": [
+      "The Carracci Cartoons:\nMyths in the Making"
+    ],
+    "title": "Under 18s",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "aaa95de4-29f6-4c19-8361-3c73fdede5a7",
+    "sortOrder": 8,
+    "subheadings": [
+      "The Carracci Cartoons:\nMyths in the Making"
+    ],
+    "title": "Members",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "1bfaffeb-16ca-44b5-9f52-ce4fe598c817",
+    "sortOrder": 9,
+    "subheadings": [
+      "The Carracci Cartoons:\nMyths in the Making"
+    ],
+    "title": "Audio guide",
+    "cost": "£5",
+    "languages": [
+      "English",
+      "Italian"
+    ]
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "37a9f401-9876-479c-a7c4-ac27d086d1cb",
+    "sortOrder": 10,
+    "subheadings": [
+      "Vermeer and Music:\nThe Art of Love and Leisure"
+    ],
+    "title": "Adults",
+    "cost": "£22"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "bf59ddde-d454-4643-9aa8-d2f0af80c3c5",
+    "sortOrder": 11,
+    "subheadings": [
+      "Vermeer and Music:\nThe Art of Love and Leisure"
+    ],
+    "title": "Under 18s",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "7c881e9a-f9c2-4b4b-a153-56cb3af68d7b",
+    "sortOrder": 12,
+    "subheadings": [
+      "Vermeer and Music:\nThe Art of Love and Leisure"
+    ],
+    "title": "Members",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "c7a0b53c-988d-4e87-95d4-636bb77d435f",
+    "sortOrder": 13,
+    "subheadings": [
+      "Vermeer and Music:\nThe Art of Love and Leisure"
+    ],
+    "title": "Audio guide",
+    "cost": "£5",
+    "languages": [
+      "English",
+      "French",
+      "Dutch"
+    ]
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "bad81e7a-6ac6-47df-8f22-3fe39a47ef24",
+    "sortOrder": 14,
+    "subheadings": [
+      "Vermeer and Music:\nThe Art of Love and Leisure"
+    ],
+    "title": "All day Fridays",
+    "cost": "Pay what you wish"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "2b69695c-3c9d-4edf-9758-7e23ba1e2b55",
+    "sortOrder": 15,
+    "subheadings": [
+      "Raphael:\nCartoon and Tapestry"
+    ],
+    "title": "Admission",
+    "cost": "Free"
+  },
+  {
+    "displayPoint": "SW Level 0 Info desk",
+    "contentType": "info exhibition",
+    "startDt": "2026-05-25T00:00:00",
+    "endDt": "2026-05-25T23:59:59",
+    "areaOrder": 1,
+    "sectionOrder": 0,
+    "sectionTitle": "Exhibitions",
+    "sectionSubtitle": "<p>Concessions available</p>",
+    "position": "right",
+    "id": "c504c7fc-c51f-46a6-9739-ee985ebe820e",
+    "sortOrder": 16,
+    "subheadings": [
+      "Raphael:\nCartoon and Tapestry"
+    ],
+    "title": "Audio guide",
+    "cost": "£5",
+    "languages": [
+      "English",
+      "Italian",
+      "French",
+      "Spanish"
+    ]
+  }
+]
